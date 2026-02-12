@@ -7,7 +7,10 @@
     "userInterfaceStyle": "light",
     "ios": {
       "supportsTablet": true,
-      "bundleIdentifier": "com.budgettracker.app"
+      "bundleIdentifier": "com.budgettracker.app",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
     },
     "android": {
       "package": "com.budgettracker.app"
@@ -16,6 +19,11 @@
     "experiments": {
       "typedRoutes": true
     },
-    "sdkVersion": "54.0.0"
+    "sdkVersion": "54.0.0",
+    "extra": {
+      "eas": {
+        "projectId": "58e9eaf6-e0f2-4e80-9fff-5b4b4159dc31"
+      }
+    }
   }
 }
